@@ -7,7 +7,7 @@ I build real things, obsess over how they work, and figure out the rest along th
 
 ## Recent Build
 
-- **Sales Forecasting System** — A Django + Pandas web application that transforms historical sales data into actionable predictive intelligence.
+- **Sales Forecasting System**: Developed a microservices-based sales analysis platform utilizing React, Node.js, and FastAPI to deliver high-efficiency, modern analytics and actionable insights to users.
 - **DSA** — Daily. Not for the grind aesthetic, just because it makes me a better thinker.
 
 ---
