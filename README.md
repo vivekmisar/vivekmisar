@@ -1,7 +1,28 @@
 # Vivek Misar
 
+<img src="./header.svg" width="100%" alt="Vivek Misar. I build systems and stay for the hard part: keeping them running." />
+
 I build systems and stay for the hard part: keeping them running.
 IT undergrad in Pune, somewhere between writing the code and keeping it alive.
+
+---
+
+### Along the way
+
+- **Microsoft Certified:** Azure Fundamentals and Azure AI Fundamentals
+- **Cloud intern** at Kasnett Technologies
+- **Smart India Hackathon 2025:** built a gamified STEM learning platform
+
+---
+
+The pinned repos below are the best place to start.
+
+[LinkedIn](https://www.linkedin.com/in/vivek-misar-7464262aa) · [Certifications](https://www.credly.com/users/vivek-misar)
+
+
+<!-- I build systems and stay for the hard part: keeping them running.
+IT undergrad in Pune, somewhere between writing the code and keeping it alive.
+
 
 ---
 
@@ -24,7 +45,7 @@ IT undergrad in Pune, somewhere between writing the code and keeping it alive.
 
 The pinned repos below are the best place to start.
 
-[LinkedIn](https://www.linkedin.com/in/vivek-misar-7464262aa)  ·  [Certifications](https://www.credly.com/users/vivek-misar)
+[LinkedIn](https://www.linkedin.com/in/vivek-misar-7464262aa)  ·  [Certifications](https://www.credly.com/users/vivek-misar) -->
 
 <!-- ---
 
