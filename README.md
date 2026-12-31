@@ -1,8 +1,5 @@
-# Vivek Misar
-
 <img src="./header.svg" width="100%" alt="Vivek Misar. I build systems and stay for the hard part: keeping them running." />
 
-I build systems and stay for the hard part: keeping them running.
 IT undergrad in Pune, somewhere between writing the code and keeping it alive.
 
 ---
