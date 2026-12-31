@@ -24,7 +24,7 @@ IT undergrad in Pune, somewhere between writing the code and keeping it alive.
 
 The pinned repos below are the best place to start.
 
-[LinkedIn](https://www.linkedin.com/in/vivek-misar-7464262aa) · [Certifications](https://www.credly.com/users/vivek-misar)
+[LinkedIn](https://www.linkedin.com/in/vivek-misar-7464262aa)  ·  [Certifications](https://www.credly.com/users/vivek-misar)
 
 <!-- ---
 
