@@ -16,7 +16,7 @@
 <circle class="p" cx="722" cy="62" r="7" fill="#3fb950"/><circle cx="722" cy="62" r="7" fill="#3fb950"/>
 <text x="856" y="69" text-anchor="end" font-size="20" font-weight="600" fill="#3fb950">Operational</text>
 <line x1="40" y1="156" x2="860" y2="156" stroke="#30363d"/>
-<text x="40" y="200" font-size="23" font-weight="600" fill="#f0f6fc">Build it</text><text x="40" y="228" font-size="18.5" fill="#9da7b3">Python · Java · JavaScript · React · Node.js</text>
+<text x="40" y="200" font-size="23" font-weight="600" fill="#f0f6fc">Build it</text><text x="40" y="228" font-size="18.5" fill="#9da7b3">Python · JavaScript · React · Node.js</text>
 <rect class="b" style="animation-delay:0.00s" x="500" y="184" width="6" height="42" rx="2" fill="#2ea043"/>
 <rect class="b" style="animation-delay:0.03s" x="510" y="184" width="6" height="42" rx="2" fill="#2ea043"/>
 <rect class="b" style="animation-delay:0.05s" x="520" y="184" width="6" height="42" rx="2" fill="#2ea043"/>
@@ -53,7 +53,7 @@
 <rect class="b" style="animation-delay:0.83s" x="830" y="184" width="6" height="42" rx="2" fill="#2ea043"/>
 <rect class="b" style="animation-delay:0.85s" x="840" y="184" width="6" height="42" rx="2" fill="#2ea043"/>
 <rect class="b" style="animation-delay:0.88s" x="850" y="184" width="6" height="42" rx="2" fill="#2ea043"/>
-<text x="40" y="276" font-size="23" font-weight="600" fill="#f0f6fc">Store it</text><text x="40" y="304" font-size="18.5" fill="#9da7b3">SQL · MySQL · PostgreSQL · MongoDB</text>
+<text x="40" y="276" font-size="23" font-weight="600" fill="#f0f6fc">Store it</text><text x="40" y="304" font-size="18.5" fill="#9da7b3">SQL · MySQL · MongoDB</text>
 <rect class="b" style="animation-delay:0.12s" x="500" y="260" width="6" height="42" rx="2" fill="#2ea043"/>
 <rect class="b" style="animation-delay:0.14s" x="510" y="260" width="6" height="42" rx="2" fill="#2ea043"/>
 <rect class="b" style="animation-delay:0.17s" x="520" y="260" width="6" height="42" rx="2" fill="#2ea043"/>
