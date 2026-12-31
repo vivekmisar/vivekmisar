@@ -1,9 +1,32 @@
 # Vivek Misar
 
-Developer. Clean code isn't a preference — it's a habit.  
-I build real things, obsess over how they work, and figure out the rest along the way.
+I build systems and stay for the hard part: keeping them running.
+IT undergrad in Pune, somewhere between writing the code and keeping it alive.
 
 ---
+
+| | |
+|:---|:---|
+| **Build it** | Python · Java · JavaScript · React · Node.js · Express · Django |
+| **Store it** | SQL · MySQL · PostgreSQL · MongoDB |
+| **Run it** | Azure · Linux · Docker |
+| **Fix it** | Postman · Git · Pandas · patience |
+
+---
+
+### Along the way
+
+- **Microsoft Certified:** Azure Fundamentals and Azure AI Fundamentals
+- **Cloud intern** at Kasnett Technologies
+- **Smart India Hackathon 2025:** built a gamified STEM learning platform
+
+---
+
+The pinned repos below are the best place to start.
+
+[LinkedIn](https://www.linkedin.com/in/vivek-misar-7464262aa) · [Certifications](https://www.credly.com/users/vivek-misar)
+
+<!-- ---
 
 ## Recent Build
 
@@ -31,4 +54,4 @@ I build real things, obsess over how they work, and figure out the rest along th
 
 ---
 
-[LinkedIn](https://linkedin.com/in/vivekmisar)
+[LinkedIn](https://linkedin.com/in/vivekmisar) -->
